@@ -1,1 +1,6 @@
-{"versionCode": 32, "versionName": "2.2", "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.2/ScreenshotCrop.apk", "notes": "• Recoil sliders move in fine steps: Down / Side 0.1, From 1 ms, dot time 1 ms, Strength 0.1% and up\n• − / + next to each slider: one smallest step, for an exact value"}
+{
+  "versionCode": 33,
+  "versionName": "2.3",
+  "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.3/ScreenshotCrop.apk",
+  "notes": "• Recoil stages: one row each, like Panda (Time · Vertical · Horizontal). Drag a number left / right\n• Vertical / Horizontal use Panda's −200 … 200 scale: 10× weaker than before\n• Sliders smooth with many dots, no more lag\n• Strength is an on / off switch, up to 100%\n• Fixed a crash when moving Strength after a stage edit"
+}
