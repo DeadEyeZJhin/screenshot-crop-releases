@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "2.4",
-  "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.4/ScreenshotCrop.apk",
-  "notes": "• Import Panda Mouse Pro layouts (pmp_*.json): keys, macros, recoil presets\n• Recoil Auto-tune: spray at a wall, the app fixes the preset by itself until it says steady ✓\n• Loadouts (F3 / Recoil control → Loadouts): pick 2 guns by name, give it a key (e.g. Num1); weapon keys 1 / 2 follow the gun\n• Recoil key opens the preset in use; Next / Previous preset keys\n• Spray pad: view only until ✎ Edit, click a point to select, right click adds the next, wheel zoom, drag to pan, Del deletes\n• Status shows the loadout and the gun in hand in color\n• Strength removed; Superuser popup no longer shows; Num pad key names"
+  "versionCode": 35,
+  "versionName": "2.5",
+  "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.5/ScreenshotCrop.apk",
+  "notes": "• Auto-tune is smarter: splits a 1-stage gun into stages and shapes each one; sideways learns its own strength; changes only when 2 sprays agree, capped per spray; the starter (first 0.3 s) is left for you to set\n• Auto-tune on / off key (e.g. Num.), red AUTO-TUNE in the status, Undo last auto-tune\n• Per gun: own key, firing mode (Normal / Continuous tapping) and tap interval; New blank preset; Delete preset\n• Loadouts page is a table: tap a gun name to pick from a list; recoil card: tap the name to pick\n• Recoil on / off key; the gun in hand is remembered after a restart\n• Macro box saves as you type; status shows ▸ gun name when using a gun's own key"
 }
