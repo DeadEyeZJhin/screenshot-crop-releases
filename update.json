@@ -1,6 +1,6 @@
 {
- "versionCode": 46,
- "versionName": "3.6",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v3.6/ScreenshotCrop.apk",
- "notes": "• Camera finger no longer holds the screen: it lets go when the mouse stops (Lift if still: auto = 700 ms like GG; never = old behaviour)"
+ "versionCode": 47,
+ "versionName": "3.7",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v3.7/ScreenshotCrop.apk",
+ "notes": "• Mouse wheel = Up / Down arrow keys: one quick tap per notch in game (old Wheel↑ / Wheel↓ keys become Up / Down)\n• Block wheel before Play (Anti-detection, on): the wheel does nothing in pointer mode, like typing"
 }
