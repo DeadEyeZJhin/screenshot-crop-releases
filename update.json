@@ -1,6 +1,6 @@
 {
- "versionCode": 39,
- "versionName": "2.9",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.9/ScreenshotCrop.apk",
- "notes": "• Auto-tune watches a live picture (60+ a second): reads the first bullets too, short bursts work\n• Auto-tune works on new layouts: recoil numbers now mean the same as in Panda Mouse Pro\n• When a gun is steady, auto-tune joins similar stages into longer ones\n• Tap a stage number to type it"
+ "versionCode": 40,
+ "versionName": "3.0",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v3.0/ScreenshotCrop.apk",
+ "notes": "• Loadouts removed. New: each recoil preset has a Slot 1 / Slot 2 key. Picked up a gun? Press its Slot key once, then the game's gun keys switch the recoil with the gun\n• Game's Gun slot 1 / 2 keys are now in Settings\n• A preset goes in one slot: setting Slot 1 greys out Slot 2 (Esc clears)\n• Auto-tune reads every frame (up to ~144 a second) and finer moves (about 1 px)\n• Auto-tune ignores screen shake and fixes each stage from one spray: guns that dip mid-spray get fixed fast"
 }
