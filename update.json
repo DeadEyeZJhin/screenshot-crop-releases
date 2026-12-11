@@ -1,6 +1,6 @@
 {
- "versionCode": 37,
- "versionName": "2.7",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.7/ScreenshotCrop.apk",
- "notes": "• Share: save one game's layout (with its recoil presets, without your settings) for a friend to Import\n• An imported layout takes over from an older one for the same game\n• Auto-tune fix for phones with a second screen (HDMI) or extra displays"
+ "versionCode": 38,
+ "versionName": "2.8",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.8/ScreenshotCrop.apk",
+ "notes": "• Status bar stays on screen after changing the resolution (wm size), in the same spot"
 }
