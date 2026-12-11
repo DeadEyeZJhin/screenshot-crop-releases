@@ -1,6 +1,6 @@
 {
- "versionCode": 50,
- "versionName": "4.0",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v4.0/ScreenshotCrop.apk",
- "notes": "• Auto-tune: long stages are cut into 300 ms pieces on a spray that isn't steady, so the middle of the spray gets fixed too\n• Each gun remembers its auto-tune % (saved, survives restart and reinstall); a steady gun shows (100%) in green, even with auto-tune off"
+ "versionCode": 51,
+ "versionName": "4.1",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v4.1/ScreenshotCrop.apk",
+ "notes": "• Open recoil control / Open settings key: press it again to go straight back to shooting; press it once more and the card comes back exactly where you left it (no ✓, no Play key needed)"
 }
