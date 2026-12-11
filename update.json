@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "2.5",
-  "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.5/ScreenshotCrop.apk",
-  "notes": "• Auto-tune is smarter: splits a 1-stage gun into stages and shapes each one; sideways learns its own strength; changes only when 2 sprays agree, capped per spray; the starter (first 0.3 s) is left for you to set\n• Auto-tune on / off key (e.g. Num.), red AUTO-TUNE in the status, Undo last auto-tune\n• Per gun: own key, firing mode (Normal / Continuous tapping) and tap interval; New blank preset; Delete preset\n• Loadouts page is a table: tap a gun name to pick from a list; recoil card: tap the name to pick\n• Recoil on / off key; the gun in hand is remembered after a restart\n• Macro box saves as you type; status shows ▸ gun name when using a gun's own key"
+  "versionCode": 36,
+  "versionName": "2.6",
+  "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.6/ScreenshotCrop.apk",
+  "notes": "• Auto-tune key turns Recoil back on if it was off; Recoil OFF also turns Auto-tune off"
 }
