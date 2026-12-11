@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "2.6",
-  "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.6/ScreenshotCrop.apk",
-  "notes": "• Auto-tune key turns Recoil back on if it was off; Recoil OFF also turns Auto-tune off"
+ "versionCode": 37,
+ "versionName": "2.7",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.7/ScreenshotCrop.apk",
+ "notes": "• Share: save one game's layout (with its recoil presets, without your settings) for a friend to Import\n• An imported layout takes over from an older one for the same game\n• Auto-tune fix for phones with a second screen (HDMI) or extra displays"
 }
