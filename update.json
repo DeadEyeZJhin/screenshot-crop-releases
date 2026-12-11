@@ -2,5 +2,5 @@
   "versionCode": 34,
   "versionName": "2.4",
   "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.4/ScreenshotCrop.apk",
-  "notes": "• Import Panda Mouse Pro layouts (pmp_*.json): keys, macros, recoil presets\n• Recoil Auto-tune: spray at a wall, the app fixes the preset by itself until it says steady ✓\n"
+  "notes": "• Import Panda Mouse Pro layouts (pmp_*.json): keys, macros, recoil presets\n• Recoil Auto-tune: spray at a wall, the app fixes the preset by itself until it says steady ✓\n• Loadouts (F3 / Recoil control → Loadouts): pick 2 guns by name, give it a key (e.g. Num1); weapon keys 1 / 2 follow the gun\n• Recoil key opens the preset in use; Next / Previous preset keys\n• Spray pad: view only until ✎ Edit, click a point to select, right click adds the next, wheel zoom, drag to pan, Del deletes\n• Status shows the loadout and the gun in hand in color\n• Strength removed; Superuser popup no longer shows; Num pad key names"
 }
