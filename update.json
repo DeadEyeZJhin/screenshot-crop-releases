@@ -1,6 +1,6 @@
 {
- "versionCode": 42,
- "versionName": "3.2",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v3.2/ScreenshotCrop.apk",
- "notes": "• Key log now says WHY the game / pointer mode switched (Play key, free cursor, bag / map, app change, macro)\n• Key log shows mouse lag, aim finger lifts, Lift if still, and auto-tune frames / spray length\n• Aim stuck in a vehicle? Try LOOK ⚙ → Lift if still ~300 ms\n• Wheel keys can be the Game's Gun slot 1 / 2 keys (recoil follows the scroll switch)"
+ "versionCode": 43,
+ "versionName": "3.3",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v3.3/ScreenshotCrop.apk",
+ "notes": "• Key log: lag lines only for real lag (mouse resting is no longer logged)\n• Aim stuck in a vehicle? Try LOOK ⚙ → Lift if still ~300 ms, then send a Key log copied right when it sticks"
 }
