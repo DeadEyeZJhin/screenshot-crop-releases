@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "2.3",
-  "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.3/ScreenshotCrop.apk",
-  "notes": "• Recoil stages: one row each, like Panda (Time · Vertical · Horizontal). Drag a number left / right\n• Vertical / Horizontal use Panda's −200 … 200 scale: 10× weaker than before\n• Sliders smooth with many dots, no more lag\n• Strength is an on / off switch, up to 100%\n• Fixed a crash when moving Strength after a stage edit"
+  "versionCode": 34,
+  "versionName": "2.4",
+  "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.4/ScreenshotCrop.apk",
+  "notes": "• Import Panda Mouse Pro layouts (pmp_*.json): keys, macros, recoil presets\n• Recoil Auto-tune: spray at a wall, the app fixes the preset by itself until it says steady ✓\n"
 }
