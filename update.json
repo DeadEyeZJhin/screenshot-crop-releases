@@ -1,6 +1,6 @@
 {
- "versionCode": 51,
- "versionName": "4.1",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v4.1/ScreenshotCrop.apk",
- "notes": "• Open recoil control / Open settings key: press it again to go straight back to shooting; press it once more and the card comes back exactly where you left it (no ✓, no Play key needed)"
+ "versionCode": 52,
+ "versionName": "4.2",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v4.2/ScreenshotCrop.apk",
+ "notes": "• Draw the spray: ⇅ Flip button turns the drawing upside down (first bullet at the top, path as the mouse pulls). Your view: kept for every preset and every layout, also after a restart"
 }
