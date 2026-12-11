@@ -1,6 +1,6 @@
 {
- "versionCode": 41,
- "versionName": "3.1",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v3.1/ScreenshotCrop.apk",
- "notes": "• Mouse wheel spam: spin fast = tap, tap, tap. Settings → MOUSE WHEEL → Wheel spam gap (lower = more taps)\n• Grenade key (Settings): holding fire with a grenade doesn't pull the aim down, until you press gun 1 / gun 2\n• Aim / LOOK should no longer let go by itself when a game flashes a popup (entering a vehicle)\n• Hide / show keys key works with the cursor showing too\n• Messages always show (preset changes etc.)\n• Auto-tune works on a preset with no stages; spray pictures are no longer saved (storage)\n• Look settings: X Axis / Y Axis\n• Humanize off = no random touches in any layout (Delta Force keeps its own)\n• Smaller, simpler main screen; Anti-detection is folded until you tap it\n• Fixed a crash when dragging the ball"
+ "versionCode": 42,
+ "versionName": "3.2",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v3.2/ScreenshotCrop.apk",
+ "notes": "• Key log now says WHY the game / pointer mode switched (Play key, free cursor, bag / map, app change, macro)\n• Key log shows mouse lag, aim finger lifts, Lift if still, and auto-tune frames / spray length\n• Aim stuck in a vehicle? Try LOOK ⚙ → Lift if still ~300 ms\n• Wheel keys can be the Game's Gun slot 1 / 2 keys (recoil follows the scroll switch)"
 }
