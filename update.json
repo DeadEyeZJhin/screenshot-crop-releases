@@ -1,6 +1,6 @@
 {
- "versionCode": 43,
- "versionName": "3.3",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v3.3/ScreenshotCrop.apk",
- "notes": "• Key log: lag lines only for real lag (mouse resting is no longer logged)\n• Aim stuck in a vehicle? Try LOOK ⚙ → Lift if still ~300 ms, then send a Key log copied right when it sticks"
+ "versionCode": 44,
+ "versionName": "3.4",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v3.4/ScreenshotCrop.apk",
+ "notes": "• Mouse wheel fix: fast scrolling no longer looks like one held finger to the game (each tap now lifts, waits the Wheel spam gap, then taps again)\n• Key log: one aim line per second while the mouse moves, layout + Lift if still shown on every app switch"
 }
