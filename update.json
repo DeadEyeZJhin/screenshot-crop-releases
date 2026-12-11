@@ -1,6 +1,6 @@
 {
- "versionCode": 45,
- "versionName": "3.5",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v3.5/ScreenshotCrop.apk",
- "notes": "• A mouse whose wheel is programmed as the Up / Down arrow keys now works as a real wheel: Wheel up / down in binds, scrolls pages outside the game\n• Old binds on Up / Down keep working until you rebind them to the wheel"
+ "versionCode": 46,
+ "versionName": "3.6",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v3.6/ScreenshotCrop.apk",
+ "notes": "• Camera finger no longer holds the screen: it lets go when the mouse stops (Lift if still: auto = 700 ms like GG; never = old behaviour)"
 }
