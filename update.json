@@ -1,6 +1,6 @@
 {
- "versionCode": 56,
- "versionName": "4.6",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v4.6/ScreenshotCrop.apk",
- "notes": "• Auto-tune reads PUBG much better: spots on trees, leaves or smoke that slide around are now thrown out (PUBG went from ~30% to ~80% of the spray read the new way)\n• Auto-tune never follows your own key buttons on screen: they never move, so they could make it read \"0 px, steady\" even with no recoil control\n• Key log: spray pictures are saved clean (spot positions go in spots.txt)"
+ "versionCode": 57,
+ "versionName": "4.7",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v4.7/ScreenshotCrop.apk",
+ "notes": "• PUBG Mobile auto-tune: each spray has its own random kick, so it now reads 3 sprays and tunes once from their average (\"spray 1/3 read\" … \"2/3\" … then tunes). The random part cancels out, only the gun's real pattern is fixed. CODM still tunes after every spray"
 }
