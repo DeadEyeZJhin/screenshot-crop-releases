@@ -1,6 +1,6 @@
 {
- "versionCode": 38,
- "versionName": "2.8",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.8/ScreenshotCrop.apk",
- "notes": "• Status bar stays on screen after changing the resolution (wm size), in the same spot"
+ "versionCode": 39,
+ "versionName": "2.9",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v2.9/ScreenshotCrop.apk",
+ "notes": "• Auto-tune watches a live picture (60+ a second): reads the first bullets too, short bursts work\n• Auto-tune works on new layouts: recoil numbers now mean the same as in Panda Mouse Pro\n• When a gun is steady, auto-tune joins similar stages into longer ones\n• Tap a stage number to type it"
 }
