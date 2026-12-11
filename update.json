@@ -1,6 +1,6 @@
 {
- "versionCode": 54,
- "versionName": "4.4",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v4.4/ScreenshotCrop.apk",
- "notes": "• Auto-tune reads more accurately: it follows many small spots on walls and floor (not one big block), so a bot walking by, tracers, smoke or a flash no longer throw the reading off\n• Auto-tune steadies the end of the magazine: after a steady spray it still fixes a slow drift in the last 2 seconds\n• Draw the spray: arrow keys move the picked dot (right way when flipped too)\n• Key log: spray pictures were lost after midnight, fixed"
+ "versionCode": 55,
+ "versionName": "4.5",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v4.5/ScreenshotCrop.apk",
+ "notes": "• Recoil card: new Stage size setting for auto-tune: 150 / 300 / 500 ms (default 300), for each game, tap ⓘ for info\n• Stage list is easier to read: each row shows when it starts (0.0 s, 0.3 s …) instead of the same 300 ms in every row; tap ⏱ to edit times by hand\n• Spray drawing: the picked dot shows its time as \"Point 3 · 0.6 s\"\n• Auto-tune end-of-magazine fix now uses your stage size too, and Undo last auto-tune undoes it\n• Key log: spray pictures no longer fail when you spray again quickly"
 }
