@@ -1,6 +1,6 @@
 {
- "versionCode": 48,
- "versionName": "3.8",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v3.8/ScreenshotCrop.apk",
- "notes": "• Smooth stick (Panda style, on): the stick steps out from the centre and turns in 2 steps, 20 ms apart. Works with the game's Follow joystick\n• Camera flick fix: the aim finger waits 40 ms before landing again at the Look spot\n• Auto-tune: PUBG Mobile gets steady (CODM unchanged); quick taps under 1.2 s are not counted; no full spray is skipped any more\n• Auto-tune shows progress: AUTO-TUNE (n%) while reading, and how close each gun is to steady beside its name (n%)\n• \"steady ✓\" in green\n• Faster mouse wheel; editor of the other screen orientation closes on a tap"
+ "versionCode": 49,
+ "versionName": "3.9",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v3.9/ScreenshotCrop.apk",
+ "notes": "• Recoil stages: a steady spray no longer merges stages into 1-3 long ones (the pull stays the same)\n• Draw the spray: the climb is drawn with your Y Axis, so the shape matches the game; labels no longer cut off at the sides"
 }
