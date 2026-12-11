@@ -1,6 +1,6 @@
 {
- "versionCode": 55,
- "versionName": "4.5",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v4.5/ScreenshotCrop.apk",
- "notes": "• Recoil card: new Stage size setting for auto-tune: 150 / 300 / 500 ms (default 300), for each game, tap ⓘ for info\n• Stage list is easier to read: each row shows when it starts (0.0 s, 0.3 s …) instead of the same 300 ms in every row; tap ⏱ to edit times by hand\n• Spray drawing: the picked dot shows its time as \"Point 3 · 0.6 s\"\n• Auto-tune end-of-magazine fix now uses your stage size too, and Undo last auto-tune undoes it\n• Key log: spray pictures no longer fail when you spray again quickly"
+ "versionCode": 56,
+ "versionName": "4.6",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v4.6/ScreenshotCrop.apk",
+ "notes": "• Auto-tune reads PUBG much better: spots on trees, leaves or smoke that slide around are now thrown out (PUBG went from ~30% to ~80% of the spray read the new way)\n• Auto-tune never follows your own key buttons on screen: they never move, so they could make it read \"0 px, steady\" even with no recoil control\n• Key log: spray pictures are saved clean (spot positions go in spots.txt)"
 }
