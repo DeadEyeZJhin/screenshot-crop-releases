@@ -1,6 +1,6 @@
 {
- "versionCode": 60,
- "versionName": "5.0",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v5.0/ScreenshotCrop-5.0.apk",
- "notes": "• New look: tabs Layouts · Protection · Account · Settings, with Start / Stop in the middle\n• Layouts: add your games. Tap or hover a game's icon for Play. Edit layout, Import, Export, Share per game\n• Start asks only for what is missing (Floating windows, Battery, Activation)\n• Landscape: 2 columns on phones, more on tablets. No blank strip on the camera side\n• Button and menu sounds. Settings → Sounds: on / off, volume, choose each sound\n• New lion icon and floating ball. The recoil bar shows only inside a game\n• What's new and Check update are in Settings → Updates"
+ "versionCode": 61,
+ "versionName": "5.1",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v5.1/ScreenshotCrop-5.1.apk",
+ "notes": "• Check update sees a new version right away (no 5-minute wait)\n• Check update always checks when you tap it\n• If the update can't install by itself, a Download button gets it with your browser. Your layouts stay"
 }
