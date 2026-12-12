@@ -1,6 +1,6 @@
 {
- "versionCode": 65,
- "versionName": "5.5",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v5.5/ScreenshotCrop.apk",
- "notes": "• Cursor drawn on the system pointer layer: stays on top of Game Space and the control center (Android 14 and older; Android 16 keeps the old cursor for now)\n• Hide / show keys works with the mouse free; it types only while a keyboard is open\n• Bag / Map: + Add close spot / − Remove close spot (like Order), then drag the ✕ dot"
+ "versionCode": 66,
+ "versionName": "5.6",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v5.6/ScreenshotCrop.apk",
+ "notes": "• Settings → Screen → Cursor above screen (root, ZTE / Nubia): the phone's own pointer, on top of Game Space and the control center; drags work\n• Bag / Map on Alt no longer opens when you press Alt+X / Alt+Z for a gun preset\n• \"Macro list\" is now \"Gun preset list\"\n• Typing in a chat box no longer doubles letters"
 }
