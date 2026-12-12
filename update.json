@@ -1,6 +1,6 @@
 {
- "versionCode": 61,
- "versionName": "5.1",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v5.1/ScreenshotCrop-5.1.apk",
- "notes": "• Check update sees a new version right away (no 5-minute wait)\n• Check update always checks when you tap it\n• If the update can't install by itself, a Download button gets it with your browser. Your layouts stay"
+ "versionCode": 62,
+ "versionName": "5.2",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v5.2/ScreenshotCrop-5.2.apk",
+ "notes": "• New look for the floating editor: same colours as the main screen, smaller buttons, less scrolling\n• Floating Settings in 4 tabs: Display, Hotkeys, Mouse, Editor\n• Layouts list in 2 columns with game icons\n• Keys on screen use your accent colour\n• Grenade key is now an option on any key (old one moves over by itself)\n• Edit layout opens the editor right away\n• Fixed: Clear all on the recoil drawing now clears the stages too\n• Macro typing no longer stutters. Next / Previous preset keys removed"
 }
