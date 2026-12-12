@@ -1,6 +1,6 @@
 {
- "versionCode": 64,
- "versionName": "5.4",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v5.4/ScreenshotCrop.apk",
- "notes": "• Every number with − / + can now be typed: tap the value, type, ✓\n• ms buttons go by 10 (Order / Multi-tap timing, auto-hold wait, tap interval, Lift if still)\n• New sound picker: search, groups in boxes, favorites ☆, ▶ preview, notes ✎\n"
+ "versionCode": 65,
+ "versionName": "5.5",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v5.5/ScreenshotCrop.apk",
+ "notes": "• Cursor drawn on the system pointer layer: stays on top of Game Space and the control center (Android 14 and older; Android 16 keeps the old cursor for now)\n• Hide / show keys works with the mouse free; it types only while a keyboard is open\n• Bag / Map: + Add close spot / − Remove close spot (like Order), then drag the ✕ dot"
 }
