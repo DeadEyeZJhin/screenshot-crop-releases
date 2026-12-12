@@ -1,6 +1,6 @@
 {
- "versionCode": 63,
- "versionName": "5.3",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v5.3/ScreenshotCrop.apk",
- "notes": "• Macro recorder: record taps, swipes, mouse clicks and keys, then change the steps\n• Macro list: small list of your guns, slots and keys on screen (with its own hotkey)\n• Sound equalizer: Footsteps, Gunshots, Bass presets or your own (Settings → Sound)\n• Fire: scope can go down first, then tapping starts (Auto-hold first)\n• Multi-tap / Order: wait and press time per spot\n• Bag / Map: mouse shows only while the key is held (option)\n• Mouse home spot per layout: the pointer always shows there\n• Double-tap an empty spot to add a key; floating icon keeps its spot and stays on screen\n• Play key has no default; Lift if still auto = 50 ms; editor key again = back to the game\n• Fixed: Alt+RMB fire toggle, LMB key flashing, held Backspace, the Hide key blocking typing"
+ "versionCode": 64,
+ "versionName": "5.4",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v5.4/ScreenshotCrop.apk",
+ "notes": "• Every number with − / + can now be typed: tap the value, type, ✓\n• ms buttons go by 10 (Order / Multi-tap timing, auto-hold wait, tap interval, Lift if still)\n• New sound picker: search, groups in boxes, favorites ☆, ▶ preview, notes ✎\n"
 }
