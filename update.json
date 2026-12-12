@@ -1,6 +1,6 @@
 {
- "versionCode": 62,
- "versionName": "5.2",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v5.2/ScreenshotCrop-5.2.apk",
- "notes": "• New look for the floating editor: same colours as the main screen, smaller buttons, less scrolling\n• Floating Settings in 4 tabs: Display, Hotkeys, Mouse, Editor\n• Layouts list in 2 columns with game icons\n• Keys on screen use your accent colour\n• Grenade key is now an option on any key (old one moves over by itself)\n• Edit layout opens the editor right away\n• Fixed: Clear all on the recoil drawing now clears the stages too\n• Macro typing no longer stutters. Next / Previous preset keys removed"
+ "versionCode": 63,
+ "versionName": "5.3",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v5.3/ScreenshotCrop.apk",
+ "notes": "• Macro recorder: record taps, swipes, mouse clicks and keys, then change the steps\n• Macro list: small list of your guns, slots and keys on screen (with its own hotkey)\n• Sound equalizer: Footsteps, Gunshots, Bass presets or your own (Settings → Sound)\n• Fire: scope can go down first, then tapping starts (Auto-hold first)\n• Multi-tap / Order: wait and press time per spot\n• Bag / Map: mouse shows only while the key is held (option)\n• Mouse home spot per layout: the pointer always shows there\n• Double-tap an empty spot to add a key; floating icon keeps its spot and stays on screen\n• Play key has no default; Lift if still auto = 50 ms; editor key again = back to the game\n• Fixed: Alt+RMB fire toggle, LMB key flashing, held Backspace, the Hide key blocking typing"
 }
