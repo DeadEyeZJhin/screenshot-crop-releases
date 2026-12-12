@@ -1,6 +1,6 @@
 {
- "versionCode": 58,
- "versionName": "4.8",
- "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v4.8/ScreenshotCrop.apk",
- "notes": "• Auto-tune type per game (Settings → AUTO-TUNE): Repeating (tunes every spray, CODM), Random (average of 3 sprays, PUBG) and the new Bullets (Valorant): it reads the real bullet holes on the wall instead of the view, made for short bursts of 7-10 bullets"
+ "versionCode": 59,
+ "versionName": "4.9",
+ "url": "https://github.com/DeadEyeZJhin/screenshot-crop-releases/releases/download/v4.9/ScreenshotCrop.apk",
+ "notes": "• Combo keys: hold any key + press another key or mouse button (T+G, Alt+Right mouse). A single key now binds when you let go\n• Grenade key: recoil comes back by itself after the throw (fire let go)\n• Auto-tune Stage size is a slider, 100 to 500 ms. Every slider has − / +\n• Auto-tune reads long sprays up to 16 s (M249, Bruen, 100+ round guns)\n• Main → SCREEN: change resolution (1920×1080 or Custom). Goes back after 15 s unless you tap Keep"
 }
